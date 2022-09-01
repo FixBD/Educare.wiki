@@ -1,6 +1,6 @@
-## Customize Educare
+# Customize Educare
 
-> Educare **v1.2.2+** has two functions to customize the result card and search form
+> ### Educare **v1.2.2+** has two functions to customize the result card and search form
 
 **For customize results card:**
 `educare_custom_results($results)`
