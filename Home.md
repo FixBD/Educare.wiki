@@ -45,7 +45,9 @@ Just install and manage  your School, College, Coaching Center & personal websit
 Finally, we are going to add all the features in this plugin which you will not get in any premium plugins. And we will give you all these premium features for free. Because, we believe in freedom and understand the value of your work or dreams! 
 
 If you have face any problems and need our support (Totally Free!), Please contact us with this email:
+
 [fixbd.org@gmail.com](mailto:fixbd.org@gmail.com)
 
 Also, You can send your feedback here:
+
 [https://wordpress.org/plugins/educare/#reviews](https://wordpress.org/plugins/educare/#reviews)
