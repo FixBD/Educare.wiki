@@ -1,3 +1,7 @@
+
+### 🔗 [How To Install ](https://github.com/FixBD/Educare/wiki/How-to-Install)
+### 🔗[How To Customize Frond-End](https://github.com/FixBD/Educare/wiki/Customize-Educare)
+
 == Frequently Asked Questions ==
 
 ### Why was this plugin created?
