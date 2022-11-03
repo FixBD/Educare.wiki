@@ -29,3 +29,6 @@ For customize search form:
 https://github.com/FixBD/Educare/blob/educare/includes/support/educare-custom-results-form.php
 
 If you have face any problems and need our support (totally free!), Please contact us by email provided in plugin details.
+
+<br>
+
