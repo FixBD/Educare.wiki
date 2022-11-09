@@ -22,7 +22,7 @@ Then you can copy the demo data or manually get this file directly from your Wor
 
 <br>
 
-> _Note:_ Download a demo file before importing anything. And compare your import file with the demo file, that all (head) fields and data are correct. Also, you may notice that the result and student demo files are different. So, you need to choose specific files for importing specific data (results or students).
+> _Note:_ Download a demo file before importing anything. And compare your import file with the demo file, that all (head) fields and data are correct. Also, you may notice that the result and student demo files (head/first line) are different. So, you need to choose specific files for importing specific data (results or students).
 
 > _Recommendation:_ Prepare everything in advance if you want to make any changes to classes, groups, subjects, exams, years, additional fields and settings before importing. Then there will be no problem.
 
