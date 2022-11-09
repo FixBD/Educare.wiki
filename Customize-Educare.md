@@ -1,6 +1,6 @@
 # Customize Educare
 
-> Admin can allow to use actions (hook) for cutomize results cart or searching forms. Educare **v1.4.0+** has support hook for customize the result card and search form. So, admin can easily customize educare using hook.
+> ### Admin can allow to use actions (hook) for cutomize results cart or searching forms. Educare **v1.4.0+** has support hook for customize the result card and search form. So, admin can easily customize educare using hook.
 
 <br>
 
