@@ -8,7 +8,7 @@
 
 	add_action( 'educare_custom_results', 'my_custom_results' );
 
-### For customize search form (hook):**
+### For customize search form (hook):
 
 	add_action( 'educare_custom_results_forms', 'my_custom_search_form' );
 
