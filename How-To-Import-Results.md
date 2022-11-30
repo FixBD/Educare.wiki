@@ -13,7 +13,7 @@
 
 4. Upload the saved file to `Educare > All Results > Import Results`.
 
-> **Note:** To import all of the students at once - follow the above step (You need to select All students instead of All Results).
+> **Note:** To import all of the students at once - follow the above step (You need to select All students instead of All Results from dashboard menu).
 
 ### Demo file for students:
 https://github.com/FixBD/Educare/blob/educare/assets/files/import_demo_students.csv
