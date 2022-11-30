@@ -2,6 +2,19 @@
 
 > ### Educare help you to easily import & export unlimited students and results just one click!
 
+### To import results of all students at once:
+
+1. Download an import file from –
+`Educare > All Results > Import Results >` Scroll down 👇
+
+2. Open the downloaded demo file with Excel or any software and add your students information according to this file.
+
+3. Don't forget to save the file in **.csv** extension.
+
+4. Upload the saved file to `Educare > All Results > Import Results`.
+
+> **Note:** To import all of the students at once - follow the above step (You need to select All students instead of All Results).
+
 ### Demo file for students:
 https://github.com/FixBD/Educare/blob/educare/assets/files/import_demo_students.csv
 
